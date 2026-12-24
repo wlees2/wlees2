@@ -7,8 +7,8 @@ municipal bonds, and I'm based in New York.
 
 A live monitor that tracks prices and net asset values for 15 municipal
 closed-end funds and flags the ones trading out of line. A daily pipeline collects market data and
-SEC filings. It runs at
-[app.muni-quant.com](https://app.muni-quant.com) behind a login, and I'm happy to give a demo.
+SEC filings. Try it at [app.muni-quant.com](https://app.muni-quant.com): choose **View Demo**, no
+account needed.
 
 `FastAPI` `React` `PostgreSQL` `GitHub Actions`
 
